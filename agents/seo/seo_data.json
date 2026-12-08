@@ -2,71 +2,85 @@
   "agent_meta": {
     "agent_name": "seo_agent",
     "schema_version": "1.0",
-    "run_date": "2026-12-01",
+    "run_date": "2026-12-08",
     "status": "success",
-    "summary": "41 action items found (8 high priority)"
+    "summary": "41 action items found (7 high priority)"
   },
   "business_name": "AllAIDunia",
   "site_url": "https://www.allaidunia.com/",
-  "generated_date": "2026-12-01",
+  "generated_date": "2026-12-08",
   "window": {
-    "start": "2026-10-31",
-    "end": "2026-11-28"
+    "start": "2026-11-07",
+    "end": "2026-12-05"
   },
   "overview": {
-    "total_queries": 437,
-    "total_clicks": 13,
-    "total_impressions": 5099,
-    "avg_position": 19.2,
-    "overall_ctr": 0.25
+    "total_queries": 470,
+    "total_clicks": 19,
+    "total_impressions": 5555,
+    "avg_position": 15.8,
+    "overall_ctr": 0.34
   },
   "top_queries": [
     {
       "query": "quillbot",
-      "position": 12.8,
-      "impressions": 1522,
-      "clicks": 4,
-      "ctr": 0.3
+      "position": 10.6,
+      "impressions": 1739,
+      "clicks": 7,
+      "ctr": 0.4
     },
     {
       "query": "udio",
-      "position": 10.6,
-      "impressions": 572,
-      "clicks": 3,
-      "ctr": 0.5
+      "position": 10.2,
+      "impressions": 707,
+      "clicks": 4,
+      "ctr": 0.6
     },
     {
       "query": "ideogram",
-      "position": 24.8,
-      "impressions": 401,
-      "clicks": 0,
-      "ctr": 0
+      "position": 20.0,
+      "impressions": 442,
+      "clicks": 1,
+      "ctr": 0.2
     },
     {
       "query": "ideogram ai",
-      "position": 36.3,
-      "impressions": 240,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "otter.ai",
-      "position": 7.8,
-      "impressions": 132,
+      "position": 33.1,
+      "impressions": 230,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "quilbot",
-      "position": 10.2,
-      "impressions": 117,
+      "position": 8.8,
+      "impressions": 153,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "otter.ai",
+      "position": 7.7,
+      "impressions": 129,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "framer ai",
-      "position": 16.9,
-      "impressions": 75,
+      "position": 15.8,
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "exa ai",
+      "position": 30.4,
+      "impressions": 72,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "abodevid",
+      "position": 5.5,
+      "impressions": 66,
       "clicks": 0,
       "ctr": 0
     },
@@ -78,86 +92,72 @@
       "ctr": 0
     },
     {
-      "query": "exa ai",
-      "position": 37.0,
-      "impressions": 63,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "abodevid",
-      "position": 5.7,
-      "impressions": 59,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "quillbot ai",
-      "position": 30.8,
-      "impressions": 54,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "exa",
-      "position": 55.0,
-      "impressions": 53,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "notion ai",
-      "position": 31.3,
-      "impressions": 52,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "adobe firefly",
-      "position": 19.8,
+      "query": "grammarly",
+      "position": 19.5,
       "impressions": 50,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "grammarly",
-      "position": 20.7,
-      "impressions": 47,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "perplexity alternative",
-      "position": 36.2,
-      "impressions": 39,
+      "query": "quillbot ai",
+      "position": 19.4,
+      "impressions": 50,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "quill bot",
-      "position": 8.6,
-      "impressions": 36,
+      "position": 8.1,
+      "impressions": 47,
       "clicks": 1,
-      "ctr": 2.8
+      "ctr": 2.1
     },
     {
-      "query": "idag ai",
-      "position": 19.0,
-      "impressions": 36,
+      "query": "notion ai",
+      "position": 23.6,
+      "impressions": 47,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "prompt guru",
-      "position": 9,
+      "query": "exa",
+      "position": 49.1,
+      "impressions": 45,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "figma ai",
+      "position": 22.2,
+      "impressions": 41,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "perplexity alternative",
+      "position": 30.0,
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "adobe firefly",
+      "position": 20.6,
       "impressions": 35,
-      "clicks": 1,
-      "ctr": 2.9
+      "clicks": 0,
+      "ctr": 0
     },
     {
       "query": "perplexity alternatives",
-      "position": 20.7,
-      "impressions": 35,
+      "position": 14.7,
+      "impressions": 33,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "ideogram v3",
+      "position": 19.8,
+      "impressions": 28,
       "clicks": 0,
       "ctr": 0
     }
@@ -165,29 +165,36 @@
   "quick_wins": [
     {
       "query": "quillbot",
-      "position": 12.8,
-      "impressions": 1522,
-      "clicks": 4,
-      "ctr": 0.3
+      "position": 10.6,
+      "impressions": 1739,
+      "clicks": 7,
+      "ctr": 0.4
     },
     {
       "query": "udio",
-      "position": 10.6,
-      "impressions": 572,
-      "clicks": 3,
-      "ctr": 0.5
+      "position": 10.2,
+      "impressions": 707,
+      "clicks": 4,
+      "ctr": 0.6
     },
     {
-      "query": "otter.ai",
-      "position": 7.8,
-      "impressions": 132,
+      "query": "quilbot",
+      "position": 8.8,
+      "impressions": 153,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "quilbot",
-      "position": 10.2,
-      "impressions": 117,
+      "query": "otter.ai",
+      "position": 7.7,
+      "impressions": 129,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "abodevid",
+      "position": 5.5,
+      "impressions": 66,
       "clicks": 0,
       "ctr": 0
     },
@@ -199,37 +206,37 @@
       "ctr": 0
     },
     {
-      "query": "abodevid",
-      "position": 5.7,
-      "impressions": 59,
+      "query": "quill bot",
+      "position": 8.1,
+      "impressions": 47,
+      "clicks": 1,
+      "ctr": 2.1
+    },
+    {
+      "query": "perplexity alternatives",
+      "position": 14.7,
+      "impressions": 33,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "quill bot",
-      "position": 8.6,
-      "impressions": 36,
-      "clicks": 1,
-      "ctr": 2.8
+      "query": "appaca",
+      "position": 10.9,
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0
     },
     {
       "query": "prompt guru",
-      "position": 9,
-      "impressions": 35,
-      "clicks": 1,
-      "ctr": 2.9
-    },
-    {
-      "query": "appaca alternatives",
-      "position": 5,
-      "impressions": 24,
+      "position": 9.1,
+      "impressions": 22,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "hugging face vs junit",
       "position": 6.5,
-      "impressions": 20,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0
     }
@@ -237,50 +244,64 @@
   "low_ctr_queries": [
     {
       "query": "quillbot",
-      "position": 12.8,
-      "impressions": 1522,
-      "clicks": 4,
-      "ctr": 0.26
+      "position": 10.6,
+      "impressions": 1739,
+      "clicks": 7,
+      "ctr": 0.4
     },
     {
       "query": "udio",
-      "position": 10.6,
-      "impressions": 572,
-      "clicks": 3,
-      "ctr": 0.52
+      "position": 10.2,
+      "impressions": 707,
+      "clicks": 4,
+      "ctr": 0.57
     },
     {
       "query": "ideogram",
-      "position": 24.8,
-      "impressions": 401,
-      "clicks": 0,
-      "ctr": 0
+      "position": 20.0,
+      "impressions": 442,
+      "clicks": 1,
+      "ctr": 0.23
     },
     {
       "query": "ideogram ai",
-      "position": 36.3,
-      "impressions": 240,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "otter.ai",
-      "position": 7.8,
-      "impressions": 132,
+      "position": 33.1,
+      "impressions": 230,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "quilbot",
-      "position": 10.2,
-      "impressions": 117,
+      "position": 8.8,
+      "impressions": 153,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "otter.ai",
+      "position": 7.7,
+      "impressions": 129,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "framer ai",
-      "position": 16.9,
-      "impressions": 75,
+      "position": 15.8,
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "exa ai",
+      "position": 30.4,
+      "impressions": 72,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "abodevid",
+      "position": 5.5,
+      "impressions": 66,
       "clicks": 0,
       "ctr": 0
     },
@@ -292,114 +313,128 @@
       "ctr": 0
     },
     {
-      "query": "exa ai",
-      "position": 37.0,
-      "impressions": 63,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "abodevid",
-      "position": 5.7,
-      "impressions": 59,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "quillbot ai",
-      "position": 30.8,
-      "impressions": 54,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "exa",
-      "position": 55.0,
-      "impressions": 53,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "notion ai",
-      "position": 31.3,
-      "impressions": 52,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "adobe firefly",
-      "position": 19.8,
+      "query": "grammarly",
+      "position": 19.5,
       "impressions": 50,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "grammarly",
-      "position": 20.7,
+      "query": "quillbot ai",
+      "position": 19.4,
+      "impressions": 50,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "notion ai",
+      "position": 23.6,
       "impressions": 47,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "perplexity alternative",
-      "position": 36.2,
-      "impressions": 39,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "idag ai",
-      "position": 19.0,
-      "impressions": 36,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "perplexity alternatives",
-      "position": 20.7,
-      "impressions": 35,
+      "query": "exa",
+      "position": 49.1,
+      "impressions": 45,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "figma ai",
-      "position": 27.1,
-      "impressions": 34,
+      "position": 22.2,
+      "impressions": 41,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "appaca alternatives",
-      "position": 5,
+      "query": "perplexity alternative",
+      "position": 30.0,
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "adobe firefly",
+      "position": 20.6,
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "perplexity alternatives",
+      "position": 14.7,
+      "impressions": 33,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "ideogram v3",
+      "position": 19.8,
+      "impressions": 28,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "appaca",
+      "position": 10.9,
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "youcom ai search",
+      "position": 18.5,
       "impressions": 24,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "ai notion",
-      "position": 27.5,
+      "query": "ai copy editor",
+      "position": 29.4,
       "impressions": 23,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "exa pricing",
-      "position": 25.8,
+      "query": "ai notion",
+      "position": 27.2,
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "idag ai",
+      "position": 19.1,
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "prompt guru",
+      "position": 9.1,
       "impressions": 22,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "ai copy editor",
-      "position": 38,
-      "impressions": 20,
+      "query": "exa pricing",
+      "position": 19.0,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "ai duniya",
-      "position": 3.0,
-      "impressions": 20,
+      "query": "exa vs perplexity",
+      "position": 38.4,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "hugging face vs junit",
+      "position": 6.5,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0
     },
@@ -411,99 +446,57 @@
       "ctr": 0
     },
     {
-      "query": "exa vs perplexity",
-      "position": 44.5,
-      "impressions": 20,
+      "query": "ideogram.",
+      "position": 25.4,
+      "impressions": 17,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "figma ai pricing",
-      "position": 54.7,
-      "impressions": 20,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "hugging face vs junit",
-      "position": 6.5,
-      "impressions": 20,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "appaca",
-      "position": 11.1,
-      "impressions": 18,
+      "query": "arxiv trending pricing",
+      "position": 14.3,
+      "impressions": 16,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "is ideogram free",
-      "position": 10.2,
-      "impressions": 18,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "perplexity vs exa",
-      "position": 57.2,
-      "impressions": 18,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "quill bot ai",
-      "position": 35.5,
-      "impressions": 18,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "ideogram.",
-      "position": 37.1,
-      "impressions": 17,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "promptguru",
-      "position": 8.9,
-      "impressions": 17,
-      "clicks": 0,
-      "ctr": 0
-    },
-    {
-      "query": "dunia ai",
-      "position": 7.9,
+      "position": 10.6,
       "impressions": 16,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "youcom ai search",
-      "position": 18.4,
+      "query": "مواقع ai",
+      "position": 38,
       "impressions": 16,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "ideogram v3",
-      "position": 17.5,
+      "query": "ai copy",
+      "position": 48.5,
       "impressions": 15,
       "clicks": 0,
       "ctr": 0
     },
     {
       "query": "new ai websites",
-      "position": 28.6,
+      "position": 28.3,
       "impressions": 15,
       "clicks": 0,
       "ctr": 0
     },
     {
-      "query": "مواقع ai",
-      "position": 39.9,
+      "query": "perplexity vs exa",
+      "position": 43.6,
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "query": "quill bot ai",
+      "position": 27.5,
       "impressions": 15,
       "clicks": 0,
       "ctr": 0
@@ -544,7 +537,7 @@
         "robots_txt_state": "ALLOWED",
         "indexing_state": "INDEXING_ALLOWED",
         "page_fetch_state": "SUCCESSFUL",
-        "last_crawl_time": "2026-11-22T05:27:09Z"
+        "last_crawl_time": "2026-12-03T11:09:35Z"
       },
       "noindex": false,
       "canonical": {
@@ -558,10 +551,10 @@
         "has_og_image": true
       },
       "pagespeed": {
-        "performance_score": 0.81,
-        "lcp_display": "4.7 s",
-        "cls_display": "0.042",
-        "tbt_display": "60 ms"
+        "performance_score": 0.89,
+        "lcp_display": "2.9 s",
+        "cls_display": "0.04",
+        "tbt_display": "230 ms"
       }
     },
     {
@@ -592,7 +585,7 @@
         "robots_txt_state": "ALLOWED",
         "indexing_state": "INDEXING_ALLOWED",
         "page_fetch_state": "SUCCESSFUL",
-        "last_crawl_time": "2026-10-18T17:43:10Z"
+        "last_crawl_time": "2026-12-04T06:26:22Z"
       },
       "noindex": false,
       "canonical": {
@@ -606,10 +599,10 @@
         "has_og_image": true
       },
       "pagespeed": {
-        "performance_score": 0.97,
+        "performance_score": 0.98,
         "lcp_display": "1.5 s",
         "cls_display": "0.079",
-        "tbt_display": "120 ms"
+        "tbt_display": "60 ms"
       }
     },
     {
@@ -654,10 +647,10 @@
         "has_og_image": true
       },
       "pagespeed": {
-        "performance_score": 0.99,
+        "performance_score": 0.85,
         "lcp_display": "1.5 s",
-        "cls_display": "0.026",
-        "tbt_display": "70 ms"
+        "cls_display": "0.059",
+        "tbt_display": "560 ms"
       }
     },
     {
@@ -704,7 +697,7 @@
       "pagespeed": {
         "performance_score": 0.99,
         "lcp_display": "1.5 s",
-        "cls_display": "0.027",
+        "cls_display": "0.067",
         "tbt_display": "0 ms"
       }
     },
@@ -736,7 +729,7 @@
         "robots_txt_state": "ALLOWED",
         "indexing_state": "INDEXING_ALLOWED",
         "page_fetch_state": "SUCCESSFUL",
-        "last_crawl_time": "2026-11-02T18:37:33Z"
+        "last_crawl_time": "2026-12-06T16:42:10Z"
       },
       "noindex": false,
       "canonical": {
@@ -751,7 +744,7 @@
       },
       "pagespeed": {
         "performance_score": 1,
-        "lcp_display": "1.3 s",
+        "lcp_display": "1.4 s",
         "cls_display": "0",
         "tbt_display": "0 ms"
       }
@@ -780,7 +773,7 @@
       "js_blindspot": null,
       "indexing": {
         "verdict": "NEUTRAL",
-        "coverage_state": "URL is unknown to Google",
+        "coverage_state": "Discovered - currently not indexed",
         "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "indexing_state": "INDEXING_STATE_UNSPECIFIED",
         "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1042,12 +1035,12 @@
       },
       "js_blindspot": null,
       "indexing": {
-        "verdict": "NEUTRAL",
-        "coverage_state": "Discovered - currently not indexed",
-        "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexing_state": "INDEXING_STATE_UNSPECIFIED",
-        "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-        "last_crawl_time": null
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-12-03T23:53:18Z"
       },
       "noindex": false,
       "canonical": {
@@ -1391,7 +1384,7 @@
         "robots_txt_state": "ALLOWED",
         "indexing_state": "INDEXING_ALLOWED",
         "page_fetch_state": "SUCCESSFUL",
-        "last_crawl_time": "2026-09-23T06:35:57Z"
+        "last_crawl_time": "2026-12-06T19:44:53Z"
       },
       "noindex": false,
       "canonical": {
@@ -1563,7 +1556,7 @@
         "robots_txt_state": "ALLOWED",
         "indexing_state": "INDEXING_ALLOWED",
         "page_fetch_state": "SUCCESSFUL",
-        "last_crawl_time": "2026-09-23T11:55:57Z"
+        "last_crawl_time": "2026-12-08T13:51:12Z"
       },
       "noindex": false,
       "canonical": {
@@ -1628,8 +1621,8 @@
   },
   "action_items": [
     {
-      "id": "77646128ec",
-      "description": "Page speed could be better (Lighthouse performance score: 81/100, mobile). LCP: 4.7 s, CLS: 0.042.",
+      "id": "c972f48aec",
+      "description": "Page speed could be better (Lighthouse performance score: 89/100, mobile). LCP: 2.9 s, CLS: 0.04.",
       "priority": "medium",
       "category": "technical",
       "suggested_agent": "manual",
@@ -1676,6 +1669,18 @@
       "target_range": null
     },
     {
+      "id": "3b12d8fb30",
+      "description": "Page speed could be better (Lighthouse performance score: 85/100, mobile). LCP: 1.5 s, CLS: 0.059.",
+      "priority": "medium",
+      "category": "technical",
+      "suggested_agent": "manual",
+      "page": "https://www.allaidunia.com/contact.html",
+      "proposed_fix": null,
+      "field_type": null,
+      "current_value": null,
+      "target_range": null
+    },
+    {
       "id": "30fb433b50",
       "description": "Only ~66 words — more substantive content tends to rank better.",
       "priority": "medium",
@@ -1712,8 +1717,8 @@
       "target_range": null
     },
     {
-      "id": "95b6c740e6",
-      "description": "Not indexed by Google: verdict is 'NEUTRAL' — URL is unknown to Google. A page that isn't indexed gets zero search traffic no matter how well it's optimized otherwise. Use Search Console's URL Inspection tool to request indexing directly.",
+      "id": "3db299b843",
+      "description": "Not indexed by Google: verdict is 'NEUTRAL' — Discovered - currently not indexed. A page that isn't indexed gets zero search traffic no matter how well it's optimized otherwise. Use Search Console's URL Inspection tool to request indexing directly.",
       "priority": "high",
       "category": "technical",
       "suggested_agent": "manual",
@@ -1754,18 +1759,6 @@
       "category": "ai_search_geo",
       "suggested_agent": "content_agent",
       "page": "https://www.allaidunia.com/video-ai-tools.html",
-      "proposed_fix": null,
-      "field_type": null,
-      "current_value": null,
-      "target_range": null
-    },
-    {
-      "id": "a8ca9b6116",
-      "description": "Not indexed by Google: verdict is 'NEUTRAL' — Discovered - currently not indexed. A page that isn't indexed gets zero search traffic no matter how well it's optimized otherwise. Use Search Console's URL Inspection tool to request indexing directly.",
-      "priority": "high",
-      "category": "technical",
-      "suggested_agent": "manual",
-      "page": "https://www.allaidunia.com/best-free-ai-video-editing-tools.html",
       "proposed_fix": null,
       "field_type": null,
       "current_value": null,
@@ -2000,8 +1993,8 @@
       "target_range": null
     },
     {
-      "id": "6d649f27e2",
-      "description": "Query \"quillbot\" gets 1522 impressions but only 0.26% CTR at position 12.8 — likely needs a more compelling title/meta description.",
+      "id": "583b922348",
+      "description": "Query \"quillbot\" gets 1739 impressions but only 0.4% CTR at position 10.6 — likely needs a more compelling title/meta description.",
       "priority": "medium",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2012,8 +2005,8 @@
       "target_range": null
     },
     {
-      "id": "e13470595a",
-      "description": "Query \"udio\" gets 572 impressions but only 0.52% CTR at position 10.6 — likely needs a more compelling title/meta description.",
+      "id": "ff45a0c9c7",
+      "description": "Query \"udio\" gets 707 impressions but only 0.57% CTR at position 10.2 — likely needs a more compelling title/meta description.",
       "priority": "medium",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2024,8 +2017,8 @@
       "target_range": null
     },
     {
-      "id": "cbe57ac2e3",
-      "description": "Query \"ideogram\" gets 401 impressions but only 0% CTR at position 24.8 — likely needs a more compelling title/meta description.",
+      "id": "866fa3c71a",
+      "description": "Query \"ideogram\" gets 442 impressions but only 0.23% CTR at position 20.0 — likely needs a more compelling title/meta description.",
       "priority": "medium",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2036,8 +2029,8 @@
       "target_range": null
     },
     {
-      "id": "d69d2e6347",
-      "description": "Query \"ideogram ai\" gets 240 impressions but only 0% CTR at position 36.3 — likely needs a more compelling title/meta description.",
+      "id": "0c4b99f377",
+      "description": "Query \"ideogram ai\" gets 230 impressions but only 0% CTR at position 33.1 — likely needs a more compelling title/meta description.",
       "priority": "medium",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2048,8 +2041,8 @@
       "target_range": null
     },
     {
-      "id": "53f24ebfac",
-      "description": "Query \"otter.ai\" gets 132 impressions but only 0% CTR at position 7.8 — likely needs a more compelling title/meta description.",
+      "id": "988a2d2096",
+      "description": "Query \"quilbot\" gets 153 impressions but only 0% CTR at position 8.8 — likely needs a more compelling title/meta description.",
       "priority": "medium",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2060,8 +2053,8 @@
       "target_range": null
     },
     {
-      "id": "87c9e83f81",
-      "description": "\"quillbot\" ranks position 12.8 with 1522 impressions — a supporting blog post or added internal links could push this onto page 1.",
+      "id": "6008142489",
+      "description": "\"quillbot\" ranks position 10.6 with 1739 impressions — a supporting blog post or added internal links could push this onto page 1.",
       "priority": "high",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2072,8 +2065,8 @@
       "target_range": null
     },
     {
-      "id": "ac05ef6d45",
-      "description": "\"udio\" ranks position 10.6 with 572 impressions — a supporting blog post or added internal links could push this onto page 1.",
+      "id": "a9e1109882",
+      "description": "\"udio\" ranks position 10.2 with 707 impressions — a supporting blog post or added internal links could push this onto page 1.",
       "priority": "high",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2084,8 +2077,8 @@
       "target_range": null
     },
     {
-      "id": "1313e848c0",
-      "description": "\"otter.ai\" ranks position 7.8 with 132 impressions — a supporting blog post or added internal links could push this onto page 1.",
+      "id": "976793d2d3",
+      "description": "\"quilbot\" ranks position 8.8 with 153 impressions — a supporting blog post or added internal links could push this onto page 1.",
       "priority": "high",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2096,8 +2089,8 @@
       "target_range": null
     },
     {
-      "id": "04c1210fa2",
-      "description": "\"quilbot\" ranks position 10.2 with 117 impressions — a supporting blog post or added internal links could push this onto page 1.",
+      "id": "feba9c5f5f",
+      "description": "\"otter.ai\" ranks position 7.7 with 129 impressions — a supporting blog post or added internal links could push this onto page 1.",
       "priority": "high",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
@@ -2108,8 +2101,8 @@
       "target_range": null
     },
     {
-      "id": "4a27aa897d",
-      "description": "\"looka alternatives\" ranks position 9.4 with 65 impressions — a supporting blog post or added internal links could push this onto page 1.",
+      "id": "8cdea4def1",
+      "description": "\"abodevid\" ranks position 5.5 with 66 impressions — a supporting blog post or added internal links could push this onto page 1.",
       "priority": "high",
       "category": "content_opportunity",
       "suggested_agent": "content_agent",
