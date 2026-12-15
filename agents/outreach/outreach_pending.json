@@ -2,9 +2,9 @@
   "agent_meta": {
     "agent_name": "outreach_agent",
     "schema_version": "1.0",
-    "run_date": "2026-12-08",
+    "run_date": "2026-12-15",
     "status": "success",
-    "summary": "0 backlink draft(s), 0 sponsorship draft(s) queued for review (live-site check: ok)"
+    "summary": "0 backlink draft(s), 0 sponsorship draft(s) queued for review (live-site check: could not fetch site, skipped this run)"
   },
   "action_items": [
     {
