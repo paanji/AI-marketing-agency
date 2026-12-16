@@ -1,7 +1,7 @@
 # SEO Report — AllAIDunia
-_2026-12-08_
+_2026-12-16_
 
-Data window: 2026-11-07 to 2026-12-05 (vs. prior 2026-10-10 to 2026-11-06)
+Data window: 2026-11-15 to 2026-12-13 (vs. prior 2026-10-18 to 2026-11-14)
 
 ## Recommended Actions
 Prioritized suggestions combining Search Console data and a live site audit. Items tagged for `content_agent` will be actioned automatically once that agent exists — items tagged `manual` need a person for now.
@@ -9,23 +9,21 @@ Prioritized suggestions combining Search Console data and a live site audit. Ite
 ### High Priority
 - [technical] Not indexed by Google: verdict is 'NEUTRAL' — Discovered - currently not indexed. A page that isn't indexed gets zero search traffic no matter how well it's optimized otherwise. Use Search Console's URL Inspection tool to request indexing directly. _(page: https://www.allaidunia.com/guides/video-generation.html)_ — *suggested owner: manual*
 - [technical] Not indexed by Google: verdict is 'NEUTRAL' — Discovered - currently not indexed. A page that isn't indexed gets zero search traffic no matter how well it's optimized otherwise. Use Search Console's URL Inspection tool to request indexing directly. _(page: https://www.allaidunia.com/video-ai-tools.html)_ — *suggested owner: manual*
-- [content_opportunity] "quillbot" ranks position 10.6 with 1739 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
-- [content_opportunity] "udio" ranks position 10.2 with 707 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
-- [content_opportunity] "quilbot" ranks position 8.8 with 153 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
-- [content_opportunity] "otter.ai" ranks position 7.7 with 129 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
-- [content_opportunity] "abodevid" ranks position 5.5 with 66 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
+- [content_opportunity] "quillbot" ranks position 8.3 with 2355 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
+- [content_opportunity] "udio" ranks position 7.7 with 1083 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
+- [content_opportunity] "ideogram" ranks position 14.8 with 421 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
+- [content_opportunity] "quilbot" ranks position 7.4 with 251 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
+- [content_opportunity] "quill bot" ranks position 6.9 with 104 impressions — a supporting blog post or added internal links could push this onto page 1. — *suggested owner: content_agent*
 
 ### Medium Priority
-- [technical] Page speed could be better (Lighthouse performance score: 89/100, mobile). LCP: 2.9 s, CLS: 0.04. _(page: https://www.allaidunia.com/)_ — *suggested owner: manual*
 - [content_opportunity] Only ~113 words — more substantive content tends to rank better. _(page: https://www.allaidunia.com/contact.html)_ — *suggested owner: content_agent*
-- [technical] Page speed could be better (Lighthouse performance score: 85/100, mobile). LCP: 1.5 s, CLS: 0.059. _(page: https://www.allaidunia.com/contact.html)_ — *suggested owner: manual*
 - [content_opportunity] Only ~66 words — more substantive content tends to rank better. _(page: https://www.allaidunia.com/prompt-guru.html)_ — *suggested owner: content_agent*
 - [technical] No canonical tag — recommended so search engines know the definitive URL for this page, especially relevant given this site previously had a www/non-www duplication issue. _(page: https://www.allaidunia.com/prompt-guru.html)_ — *suggested owner: manual*
-- [content_opportunity] Query "quillbot" gets 1739 impressions but only 0.4% CTR at position 10.6 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
-- [content_opportunity] Query "udio" gets 707 impressions but only 0.57% CTR at position 10.2 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
-- [content_opportunity] Query "ideogram" gets 442 impressions but only 0.23% CTR at position 20.0 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
-- [content_opportunity] Query "ideogram ai" gets 230 impressions but only 0% CTR at position 33.1 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
-- [content_opportunity] Query "quilbot" gets 153 impressions but only 0% CTR at position 8.8 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
+- [content_opportunity] Query "quillbot" gets 2355 impressions but only 0.38% CTR at position 8.3 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
+- [content_opportunity] Query "udio" gets 1083 impressions but only 0.55% CTR at position 7.7 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
+- [content_opportunity] Query "ideogram" gets 421 impressions but only 0.24% CTR at position 14.8 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
+- [content_opportunity] Query "quilbot" gets 251 impressions but only 0% CTR at position 7.4 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
+- [content_opportunity] Query "ideogram ai" gets 202 impressions but only 0% CTR at position 29.6 — likely needs a more compelling title/meta description. — *suggested owner: content_agent*
 
 ### Low Priority
 - [ai_search_geo] No lists or tables — AI answer engines strongly prefer content structured for easy extraction and citation. _(page: https://www.allaidunia.com/)_ — *suggested owner: content_agent*
@@ -55,13 +53,13 @@ Prioritized suggestions combining Search Console data and a live site audit. Ite
 
 
 ## Historical Trend
-Comparing this run (2026-12-08) to the earliest recorded snapshot (2026-07-07, ~22 week(s) ago):
+Comparing this run (2026-12-16) to the earliest recorded snapshot (2026-07-07, ~23 week(s) ago):
 
 | Metric | Then | Now | Change |
 |---|---|---|---|
-| Total clicks | 0 | 19 | 📈 +19 |
-| Total impressions | 4 | 5555 | 📈 +5551 |
-| Avg. position | 8.8 | 15.8 | 📉 +7.0 |
+| Total clicks | 0 | 25 | 📈 +25 |
+| Total impressions | 4 | 6964 | 📈 +6960 |
+| Avg. position | 8.8 | 11.4 | 📉 +2.6 |
 | Pages indexed | 1/3 | 23/25 | 📈 +22 |
 | High-priority issues | 2 | 7 | 📉 +5 |
 
@@ -69,11 +67,11 @@ Comparing this run (2026-12-08) to the earliest recorded snapshot (2026-07-07, ~
 ## Overview
 | Metric | Value |
 |---|---|
-| Total queries seen | 470 |
-| Total clicks | 19 |
-| Total impressions | 5555 |
-| Average position | 15.8 |
-| Overall CTR | 0.34% |
+| Total queries seen | 543 |
+| Total clicks | 25 |
+| Total impressions | 6964 |
+| Average position | 11.4 |
+| Overall CTR | 0.36% |
 
 ## AI Search Readiness (GEO/AEO)
 Whether AI answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) can find, understand, and cite this site.
@@ -117,23 +115,23 @@ Whether AI answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) can
 
 | Query | Position | Impressions | Clicks | CTR |
 |---|---|---|---|---|
-| quillbot | 10.6 | 1739 | 7 | 0.4% |
-| udio | 10.2 | 707 | 4 | 0.6% |
-| ideogram | 20.0 | 442 | 1 | 0.2% |
-| ideogram ai | 33.1 | 230 | 0 | 0% |
-| quilbot | 8.8 | 153 | 0 | 0% |
-| otter.ai | 7.7 | 129 | 0 | 0% |
-| framer ai | 15.8 | 91 | 0 | 0% |
-| exa ai | 30.4 | 72 | 0 | 0% |
-| abodevid | 5.5 | 66 | 0 | 0% |
-| looka alternatives | 9.4 | 65 | 0 | 0% |
-| grammarly | 19.5 | 50 | 0 | 0% |
-| quillbot ai | 19.4 | 50 | 0 | 0% |
-| quill bot | 8.1 | 47 | 1 | 2.1% |
-| notion ai | 23.6 | 47 | 0 | 0% |
-| exa | 49.1 | 45 | 0 | 0% |
-| figma ai | 22.2 | 41 | 0 | 0% |
-| perplexity alternative | 30.0 | 39 | 0 | 0% |
-| adobe firefly | 20.6 | 35 | 0 | 0% |
-| perplexity alternatives | 14.7 | 33 | 0 | 0% |
-| ideogram v3 | 19.8 | 28 | 0 | 0% |
+| quillbot | 8.3 | 2355 | 9 | 0.4% |
+| udio | 7.7 | 1083 | 6 | 0.6% |
+| ideogram | 14.8 | 421 | 1 | 0.2% |
+| quilbot | 7.4 | 251 | 0 | 0% |
+| ideogram ai | 29.6 | 202 | 0 | 0% |
+| quill bot | 6.9 | 104 | 2 | 1.9% |
+| otter.ai | 7.6 | 99 | 0 | 0% |
+| quillbot ai | 11.3 | 73 | 0 | 0% |
+| framer ai | 13.9 | 67 | 0 | 0% |
+| abodevid | 5.4 | 62 | 0 | 0% |
+| exa ai | 24.4 | 62 | 0 | 0% |
+| grammarly | 11.8 | 59 | 0 | 0% |
+| figma ai | 16.4 | 46 | 0 | 0% |
+| quillbott | 8.2 | 44 | 0 | 0% |
+| reclaimai | 7.9 | 42 | 0 | 0% |
+| quillbottt | 6.8 | 41 | 0 | 0% |
+| notion ai | 18.4 | 39 | 0 | 0% |
+| quillbo | 6.8 | 39 | 0 | 0% |
+| quillbot free trial | 9.8 | 38 | 0 | 0% |
+| ai duniya | 3.1 | 36 | 2 | 5.6% |
