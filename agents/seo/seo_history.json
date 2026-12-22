@@ -388,5 +388,19 @@
     "action_items_total": 39,
     "action_items_high": 7,
     "avg_pagespeed_score": 98
+  },
+  {
+    "date": "2026-12-22",
+    "window_start": "2026-11-21",
+    "window_end": "2026-12-19",
+    "total_clicks": 20,
+    "total_impressions": 6084,
+    "avg_position": 10.4,
+    "overall_ctr": 0.33,
+    "pages_checked": 25,
+    "pages_indexed": 23,
+    "action_items_total": 40,
+    "action_items_high": 7,
+    "avg_pagespeed_score": 96
   }
 ]
