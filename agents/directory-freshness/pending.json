@@ -2412,5 +2412,39 @@
     "discovery_points": 510,
     "discovered_date": "2026-12-21",
     "approved": null
+  },
+  {
+    "id": "tracking-hn-sentiment-on-ai-labs-and-their-models",
+    "name": "Tracking HN sentiment on AI labs and their models",
+    "cat": "Uncategorized",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "color": "#7c6cfa",
+    "text": "#fff",
+    "letter": "T",
+    "desc": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "isNew": true,
+    "featured": false,
+    "source": "discovered",
+    "discovery_source": "Show HN",
+    "discovery_points": 497,
+    "discovered_date": "2026-12-28",
+    "approved": null
+  },
+  {
+    "id": "vespin",
+    "name": "Vespin",
+    "cat": "Uncategorized",
+    "url": "https://vespin.dev/",
+    "color": "#7c6cfa",
+    "text": "#fff",
+    "letter": "V",
+    "desc": "Show HN: Vespin – a Slack style workspace for coding agents",
+    "isNew": true,
+    "featured": false,
+    "source": "discovered",
+    "discovery_source": "Show HN",
+    "discovery_points": 16,
+    "discovered_date": "2026-12-28",
+    "approved": null
   }
 ]
